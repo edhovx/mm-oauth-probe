@@ -1,0 +1,14 @@
+{
+ "client_id": "https://edhovx.github.io/mm-oauth-probe/client2.json",
+ "client_name": "loops-bb-c114",
+ "redirect_uris": [
+  "https://example.com/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
